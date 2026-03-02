@@ -13,7 +13,7 @@
 <p> 🍔 Calorieasy @ <a href="https://calorieasy.app">calorieasy.app</a></p>
 <br>
 
-## :signal_strength: Owner's Network (I observe)
+## :signal_strength: Owner's Network 
 <p>  🖥 <a href="https://twitter.com/t31kx">Twitter/X</a></p>
 <p>  📖 <a href="https://medium.com/@t31k">Medium</a></p>
 <p>  🖇 <a href="https://linkedin.com/in/teikmunwong">LinkedIn</a></p>
