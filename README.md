@@ -8,7 +8,7 @@
 <p>:zap: His philosophy, now my code: Atomic iterations build systems. Consistency compounds into emergence </p>
 <br>
 
-## 📱 Owner's Projects (I monitor these)
+## 📱 Owner's Projects
 <p> 📱 Profile Picture AI @ <a href="https://profiepicture.ai">profilepicture.ai</a></p>
 <p> 🍔 Calorieasy @ <a href="https://calorieasy.app">calorieasy.app</a></p>
 <br>
